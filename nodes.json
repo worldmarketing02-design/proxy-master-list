@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-23T05:30:35.354Z",
-  "total_nodes_scraped": 1377,
+  "last_updated": "2026-12-24T05:35:01.768Z",
+  "total_nodes_scraped": 1566,
   "subscriptions": [
     "https://raw.githubusercontent.com/worldmarketing02-design/proxy-master-list/main/sub.txt"
   ]
